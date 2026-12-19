@@ -1,4 +1,4 @@
-# InsightHub – Interactive Analytics Dashboard
+# D2-T2--Interactive-Analytics-Dashboard# InsightHub – Interactive Analytics Dashboard
 
 InsightHub is a responsive and interactive analytics dashboard developed using HTML, CSS, and Vanilla JavaScript.
 
